@@ -1,5 +1,5 @@
 {
-  "attempted_at_utc": "2026-12-11T03:02:46.054497+00:00",
+  "attempted_at_utc": "2026-12-12T03:02:39.854979+00:00",
   "max_pages": 10,
   "max_details_per_source": 200,
   "source_time_budget_seconds": 2400,
@@ -7,100 +7,155 @@
     {
       "source": "GhanaCurrentJobs",
       "discovered": 198,
-      "updated": 200,
-      "new_records": 3,
-      "failed": 0,
-      "unavailable": 0,
-      "excluded": 0,
-      "deferred": 160,
-      "queued": 19,
-      "attempted": 200,
-      "pages_checked": 10,
-      "last_success_utc": "2026-12-11T03:17:50.206203+00:00",
-      "page_limit": 10,
-      "detail_limit": 200,
-      "time_budget_seconds": 2400,
-      "discovery_stop": "Page limit reached",
-      "result": "Completed within limits; queue remains",
-      "last_successful_download_utc": "2026-12-11T03:17:50.150281+00:00"
-    },
-    {
-      "source": "JobWeb Ghana",
-      "discovered": 100,
-      "updated": 75,
+      "updated": 105,
       "new_records": 0,
       "failed": 0,
       "unavailable": 0,
       "excluded": 0,
-      "deferred": 106,
+      "deferred": 274,
       "queued": 0,
-      "attempted": 75,
+      "attempted": 105,
       "pages_checked": 10,
-      "last_success_utc": "2026-12-11T03:22:27.215476+00:00",
+      "last_success_utc": "2026-12-12T03:10:40.932707+00:00",
       "page_limit": 10,
       "detail_limit": 200,
       "time_budget_seconds": 2400,
       "discovery_stop": "Page limit reached",
       "result": "Success within selected scope",
-      "last_successful_download_utc": "2026-12-11T03:22:27.146905+00:00"
+      "last_successful_download_utc": "2026-12-12T03:10:40.877108+00:00"
     },
     {
-      "source": "BusinessGhana",
-      "discovered": 484,
-      "updated": 199,
-      "new_records": 21,
+      "source": "JobWeb Ghana",
+      "discovered": 100,
+      "updated": 25,
+      "new_records": 0,
       "failed": 0,
-      "unavailable": 1,
+      "unavailable": 0,
       "excluded": 0,
-      "deferred": 424,
-      "queued": 262,
-      "attempted": 200,
+      "deferred": 156,
+      "queued": 0,
+      "attempted": 25,
       "pages_checked": 10,
-      "last_success_utc": "2026-12-11T03:59:37.123146+00:00",
+      "last_success_utc": "2026-12-12T03:12:32.538629+00:00",
       "page_limit": 10,
       "detail_limit": 200,
       "time_budget_seconds": 2400,
       "discovery_stop": "Page limit reached",
-      "result": "Completed within limits; queue remains",
-      "last_successful_download_utc": "2026-12-11T03:59:37.058764+00:00"
+      "result": "Success within selected scope",
+      "last_successful_download_utc": "2026-12-12T03:12:32.467105+00:00"
+    },
+    {
+      "source": "BusinessGhana",
+      "discovered": 81,
+      "updated": 154,
+      "new_records": 12,
+      "failed": 2,
+      "unavailable": 3,
+      "excluded": 0,
+      "deferred": 475,
+      "queued": 266,
+      "attempted": 158,
+      "pages_checked": 1,
+      "last_success_utc": "2026-12-11T03:59:37.123146+00:00",
+      "page_limit": 10,
+      "detail_limit": 200,
+      "time_budget_seconds": 2400,
+      "discovery_stop": "Listing request/structure failed",
+      "detail_stop": "Source time budget reached",
+      "result": "Partial",
+      "last_successful_download_utc": "2026-12-12T03:52:37.785233+00:00"
     },
     {
       "source": "GLMIS",
       "discovered": 27,
-      "updated": 30,
+      "updated": 8,
       "new_records": 0,
       "failed": 0,
       "unavailable": 0,
-      "excluded": 1,
-      "deferred": 20,
+      "excluded": 7,
+      "deferred": 36,
       "queued": 0,
-      "attempted": 31,
+      "attempted": 15,
       "pages_checked": 3,
-      "last_success_utc": "2026-12-11T04:02:33.832676+00:00",
+      "last_success_utc": "2026-12-12T03:54:11.774906+00:00",
       "page_limit": 3,
       "detail_limit": 50,
       "time_budget_seconds": 900,
       "discovery_stop": "Page limit reached",
       "result": "Success within selected scope",
-      "last_successful_download_utc": "2026-12-11T04:02:33.765807+00:00"
+      "last_successful_download_utc": "2026-12-12T03:54:11.706647+00:00"
     }
   ],
   "errors": [
     {
       "source": "BusinessGhana",
-      "url": "https://www.businessghana.com/site/jobs/other-healthcare-jobs/494443/HR-Admin-Officer",
-      "error": "404 Client Error: Not Found for url: https://www.businessghana.com/site/jobs/other-healthcare-jobs/494443/HR-Admin-Officer",
+      "url": "https://www.businessghana.com/site/jobs?page=2",
+      "error": "500 Server Error: Internal Server Error for url: https://www.businessghana.com/site/jobs?page=2",
+      "kind": "request_failed"
+    },
+    {
+      "source": "BusinessGhana",
+      "url": "https://www.businessghana.com/site/jobs/beautician-jobs/495233/Salon-Manager-Airport-Cantonments-Accra",
+      "error": "500 Server Error: Internal Server Error for url: https://www.businessghana.com/site/jobs/beautician-jobs/495233/Salon-Manager-Airport-Cantonments-Accra",
+      "kind": "request_failed"
+    },
+    {
+      "source": "BusinessGhana",
+      "url": "https://www.businessghana.com/site/jobs/sales-representative-jobs/494887/Sales-Representatives-At-An-Electronic-Company",
+      "error": "404 Client Error: Not Found for url: https://www.businessghana.com/site/jobs/sales-representative-jobs/494887/Sales-Representatives-At-An-Electronic-Company",
+      "kind": "page_unavailable"
+    },
+    {
+      "source": "BusinessGhana",
+      "url": "https://www.businessghana.com/site/jobs/teacher-jobs/494504/JHS-Science-Teacher-needed-at-Ablekuma-Newtown",
+      "error": "404 Client Error: Not Found for url: https://www.businessghana.com/site/jobs/teacher-jobs/494504/JHS-Science-Teacher-needed-at-Ablekuma-Newtown",
+      "kind": "page_unavailable"
+    },
+    {
+      "source": "BusinessGhana",
+      "url": "https://www.businessghana.com/site/jobs/sales-assistant-jobs/493738/Sales-Ladys-Guys",
+      "error": "404 Client Error: Not Found for url: https://www.businessghana.com/site/jobs/sales-assistant-jobs/493738/Sales-Ladys-Guys",
       "kind": "page_unavailable"
     }
   ],
   "exclusions": [
     {
       "source": "GLMIS",
-      "url": "https://www.glmis.gov.gh/JobPostings/JobDetails/5545",
+      "url": "https://www.glmis.gov.gh/JobPostings/JobDetails/5480",
+      "reason": "GLMIS advert explicitly indicates overseas work; not imported."
+    },
+    {
+      "source": "GLMIS",
+      "url": "https://www.glmis.gov.gh/JobPostings/JobDetails/5524",
+      "reason": "GLMIS advert explicitly indicates overseas work; not imported."
+    },
+    {
+      "source": "GLMIS",
+      "url": "https://www.glmis.gov.gh/JobPostings/JobDetails/5525",
+      "reason": "GLMIS advert explicitly indicates overseas work; not imported."
+    },
+    {
+      "source": "GLMIS",
+      "url": "https://www.glmis.gov.gh/JobPostings/JobDetails/5531",
+      "reason": "GLMIS advert explicitly indicates overseas work; not imported."
+    },
+    {
+      "source": "GLMIS",
+      "url": "https://www.glmis.gov.gh/JobPostings/JobDetails/5534",
+      "reason": "GLMIS advert explicitly indicates overseas work; not imported."
+    },
+    {
+      "source": "GLMIS",
+      "url": "https://www.glmis.gov.gh/JobPostings/JobDetails/5535",
+      "reason": "GLMIS advert explicitly indicates overseas work; not imported."
+    },
+    {
+      "source": "GLMIS",
+      "url": "https://www.glmis.gov.gh/JobPostings/JobDetails/5536",
       "reason": "GLMIS advert explicitly indicates overseas work; not imported."
     }
   ],
-  "finished_at_utc": "2026-12-11T04:02:33.834335+00:00",
+  "finished_at_utc": "2026-12-12T03:54:11.775945+00:00",
   "pagination": [
     {
       "source": "GhanaCurrentJobs",
@@ -295,82 +350,9 @@
       "source": "BusinessGhana",
       "page": 2,
       "url": "https://www.businessghana.com/site/jobs?page=2",
-      "new_unique_links": 45,
-      "total_unique_links": 126,
-      "result": "Continue",
-      "downloaded": true
-    },
-    {
-      "source": "BusinessGhana",
-      "page": 3,
-      "url": "https://www.businessghana.com/site/jobs?page=3",
-      "new_unique_links": 39,
-      "total_unique_links": 165,
-      "result": "Continue",
-      "downloaded": true
-    },
-    {
-      "source": "BusinessGhana",
-      "page": 4,
-      "url": "https://www.businessghana.com/site/jobs?page=4",
-      "new_unique_links": 45,
-      "total_unique_links": 210,
-      "result": "Continue",
-      "downloaded": true
-    },
-    {
-      "source": "BusinessGhana",
-      "page": 5,
-      "url": "https://www.businessghana.com/site/jobs?page=5",
-      "new_unique_links": 45,
-      "total_unique_links": 255,
-      "result": "Continue",
-      "downloaded": true
-    },
-    {
-      "source": "BusinessGhana",
-      "page": 6,
-      "url": "https://www.businessghana.com/site/jobs?page=6",
-      "new_unique_links": 47,
-      "total_unique_links": 302,
-      "result": "Continue",
-      "downloaded": true
-    },
-    {
-      "source": "BusinessGhana",
-      "page": 7,
-      "url": "https://www.businessghana.com/site/jobs?page=7",
-      "new_unique_links": 45,
-      "total_unique_links": 347,
-      "result": "Continue",
-      "downloaded": true
-    },
-    {
-      "source": "BusinessGhana",
-      "page": 8,
-      "url": "https://www.businessghana.com/site/jobs?page=8",
-      "new_unique_links": 49,
-      "total_unique_links": 396,
-      "result": "Continue",
-      "downloaded": true
-    },
-    {
-      "source": "BusinessGhana",
-      "page": 9,
-      "url": "https://www.businessghana.com/site/jobs?page=9",
-      "new_unique_links": 45,
-      "total_unique_links": 441,
-      "result": "Continue",
-      "downloaded": true
-    },
-    {
-      "source": "BusinessGhana",
-      "page": 10,
-      "url": "https://www.businessghana.com/site/jobs?page=10",
-      "new_unique_links": 43,
-      "total_unique_links": 484,
-      "result": "Page limit reached",
-      "downloaded": true
+      "result": "Listing request/structure failed",
+      "downloaded": false,
+      "error": "500 Server Error: Internal Server Error for url: https://www.businessghana.com/site/jobs?page=2"
     },
     {
       "source": "GLMIS",
