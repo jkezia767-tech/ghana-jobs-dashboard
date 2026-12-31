@@ -1,5 +1,5 @@
 {
-  "attempted_at_utc": "2026-12-30T20:46:58.049458+00:00",
+  "attempted_at_utc": "2026-12-31T17:43:25.746069+00:00",
   "max_pages": 10,
   "max_details_per_source": 200,
   "source_time_budget_seconds": 2400,
@@ -7,100 +7,272 @@
     {
       "source": "GhanaCurrentJobs",
       "discovered": 199,
-      "updated": 75,
-      "new_records": 9,
+      "updated": 79,
+      "new_records": 7,
       "failed": 0,
       "unavailable": 0,
       "excluded": 0,
-      "deferred": 419,
+      "deferred": 422,
       "queued": 0,
-      "attempted": 75,
+      "attempted": 79,
       "pages_checked": 10,
-      "last_success_utc": "2026-12-30T20:51:23.531617+00:00",
+      "last_success_utc": "2026-12-31T17:48:09.003187+00:00",
       "page_limit": 10,
       "detail_limit": 200,
       "time_budget_seconds": 2400,
       "discovery_stop": "Page limit reached",
       "result": "Success within selected scope",
-      "last_successful_download_utc": "2026-12-30T20:51:23.493549+00:00"
+      "last_successful_download_utc": "2026-12-31T17:48:08.937746+00:00"
     },
     {
       "source": "JobWeb Ghana",
       "discovered": 100,
-      "updated": 27,
-      "new_records": 13,
+      "updated": 133,
+      "new_records": 2,
       "failed": 0,
       "unavailable": 0,
       "excluded": 0,
-      "deferred": 220,
+      "deferred": 116,
       "queued": 0,
-      "attempted": 27,
+      "attempted": 133,
       "pages_checked": 10,
-      "last_success_utc": "2026-12-30T20:53:28.395246+00:00",
+      "last_success_utc": "2026-12-31T17:55:48.751769+00:00",
       "page_limit": 10,
       "detail_limit": 200,
       "time_budget_seconds": 2400,
       "discovery_stop": "Page limit reached",
       "result": "Success within selected scope",
-      "last_successful_download_utc": "2026-12-30T20:53:28.351569+00:00"
+      "last_successful_download_utc": "2026-12-31T17:55:48.668657+00:00"
     },
     {
       "source": "BusinessGhana",
-      "discovered": 494,
-      "updated": 199,
-      "new_records": 13,
-      "failed": 0,
-      "unavailable": 1,
+      "discovered": 493,
+      "updated": 76,
+      "new_records": 3,
+      "failed": 25,
+      "unavailable": 2,
       "excluded": 0,
-      "deferred": 422,
-      "queued": 402,
-      "attempted": 200,
+      "deferred": 519,
+      "queued": 405,
+      "attempted": 103,
       "pages_checked": 10,
       "last_success_utc": "2026-12-30T21:29:52.431861+00:00",
       "page_limit": 10,
       "detail_limit": 200,
       "time_budget_seconds": 2400,
       "discovery_stop": "Page limit reached",
-      "result": "Completed within limits; queue remains",
-      "last_successful_download_utc": "2026-12-30T21:29:52.385810+00:00"
+      "detail_stop": "Source time budget reached",
+      "result": "Partial",
+      "last_successful_download_utc": "2026-12-31T18:35:49.590009+00:00"
     },
     {
       "source": "GLMIS",
-      "discovered": 27,
-      "updated": 5,
-      "new_records": 0,
+      "discovered": 22,
+      "updated": 2,
+      "new_records": 2,
       "failed": 0,
       "unavailable": 0,
-      "excluded": 1,
-      "deferred": 66,
+      "excluded": 4,
+      "deferred": 69,
       "queued": 0,
       "attempted": 6,
       "pages_checked": 3,
-      "last_success_utc": "2026-12-30T21:30:39.604760+00:00",
+      "last_success_utc": "2026-12-31T18:36:37.242437+00:00",
       "page_limit": 3,
       "detail_limit": 50,
       "time_budget_seconds": 900,
-      "discovery_stop": "Page limit reached",
+      "discovery_stop": "No next-page link found",
       "result": "Success within selected scope",
-      "last_successful_download_utc": "2026-12-30T21:30:39.562823+00:00"
+      "last_successful_download_utc": "2026-12-31T18:36:32.050273+00:00"
     }
   ],
   "errors": [
     {
       "source": "BusinessGhana",
-      "url": "https://www.businessghana.com/site/jobs/teacher-jobs/448799/Female-Teachers-Wanted-for-Preschool-and-Lower-Primary",
-      "error": "404 Client Error: Not Found for url: https://www.businessghana.com/site/jobs/teacher-jobs/448799/Female-Teachers-Wanted-for-Preschool-and-Lower-Primary",
+      "url": "https://www.businessghana.com/site/jobs/customer-services-assistant-jobs/493767/Wellness-Assistant",
+      "error": "HTTPSConnectionPool(host='www.businessghana.com', port=443): Read timed out. (read timeout=40)",
+      "kind": "request_failed"
+    },
+    {
+      "source": "BusinessGhana",
+      "url": "https://www.businessghana.com/site/jobs/driver-jobs/494390/Driver-Cantonments-Accra",
+      "error": "500 Server Error: Internal Server Error for url: https://www.businessghana.com/site/jobs/driver-jobs/494390/Driver-Cantonments-Accra",
+      "kind": "request_failed"
+    },
+    {
+      "source": "BusinessGhana",
+      "url": "https://www.businessghana.com/site/jobs/other-finance-jobs/489971/Loan-Officer-Takoradi",
+      "error": "500 Server Error: Internal Server Error for url: https://www.businessghana.com/site/jobs/other-finance-jobs/489971/Loan-Officer-Takoradi",
+      "kind": "request_failed"
+    },
+    {
+      "source": "BusinessGhana",
+      "url": "https://www.businessghana.com/site/jobs/public-relations-manager-jobs/494947/Public-Relations-And-Corporate-Communications-Manager",
+      "error": "500 Server Error: Internal Server Error for url: https://www.businessghana.com/site/jobs/public-relations-manager-jobs/494947/Public-Relations-And-Corporate-Communications-Manager",
+      "kind": "request_failed"
+    },
+    {
+      "source": "BusinessGhana",
+      "url": "https://www.businessghana.com/site/jobs/it-support-jobs/495081/Technical-Assistant",
+      "error": "404 Client Error: Not Found for url: https://www.businessghana.com/site/jobs/it-support-jobs/495081/Technical-Assistant",
       "kind": "page_unavailable"
+    },
+    {
+      "source": "BusinessGhana",
+      "url": "https://www.businessghana.com/site/jobs/other-logistics-jobs/493125/Technical-Business-Development-Officer",
+      "error": "HTTPSConnectionPool(host='www.businessghana.com', port=443): Read timed out. (read timeout=40)",
+      "kind": "request_failed"
+    },
+    {
+      "source": "BusinessGhana",
+      "url": "https://www.businessghana.com/site/jobs/inside-sales-representatives-jobs/467714/Merchandiser-for-Nungua",
+      "error": "500 Server Error: Internal Server Error for url: https://www.businessghana.com/site/jobs/inside-sales-representatives-jobs/467714/Merchandiser-for-Nungua",
+      "kind": "request_failed"
+    },
+    {
+      "source": "BusinessGhana",
+      "url": "https://www.businessghana.com/site/jobs/inside-sales-representatives-jobs/490274/Sales-Person-Male-Madina",
+      "error": "500 Server Error: Internal Server Error for url: https://www.businessghana.com/site/jobs/inside-sales-representatives-jobs/490274/Sales-Person-Male-Madina",
+      "kind": "request_failed"
+    },
+    {
+      "source": "BusinessGhana",
+      "url": "https://www.businessghana.com/site/jobs/manufacturing-engineer-jobs/493459/Head-of-Engineering-Maintenance",
+      "error": "500 Server Error: Internal Server Error for url: https://www.businessghana.com/site/jobs/manufacturing-engineer-jobs/493459/Head-of-Engineering-Maintenance",
+      "kind": "request_failed"
+    },
+    {
+      "source": "BusinessGhana",
+      "url": "https://www.businessghana.com/site/jobs/marketing-executive/494236/Marketing-Officer-Kasoa-Tuba",
+      "error": "500 Server Error: Internal Server Error for url: https://www.businessghana.com/site/jobs/marketing-executive/494236/Marketing-Officer-Kasoa-Tuba",
+      "kind": "request_failed"
+    },
+    {
+      "source": "BusinessGhana",
+      "url": "https://www.businessghana.com/site/jobs/marketing-manager-jobs/493636/Marketing-Manager",
+      "error": "500 Server Error: Internal Server Error for url: https://www.businessghana.com/site/jobs/marketing-manager-jobs/493636/Marketing-Manager",
+      "kind": "request_failed"
+    },
+    {
+      "source": "BusinessGhana",
+      "url": "https://www.businessghana.com/site/jobs/marketing-manager-jobs/493929/Sales-Marketing-Manager",
+      "error": "500 Server Error: Internal Server Error for url: https://www.businessghana.com/site/jobs/marketing-manager-jobs/493929/Sales-Marketing-Manager",
+      "kind": "request_failed"
+    },
+    {
+      "source": "BusinessGhana",
+      "url": "https://www.businessghana.com/site/jobs/media-assistant-jobs/494007/Production-Assistant",
+      "error": "500 Server Error: Internal Server Error for url: https://www.businessghana.com/site/jobs/media-assistant-jobs/494007/Production-Assistant",
+      "kind": "request_failed"
+    },
+    {
+      "source": "BusinessGhana",
+      "url": "https://www.businessghana.com/site/jobs/hotel-manager-jobs/495105/Property-Operations-Manager",
+      "error": "500 Server Error: Internal Server Error for url: https://www.businessghana.com/site/jobs/hotel-manager-jobs/495105/Property-Operations-Manager",
+      "kind": "request_failed"
+    },
+    {
+      "source": "BusinessGhana",
+      "url": "https://www.businessghana.com/site/jobs/human-resources-officer-jobs/494683/Human-Resource-Officer",
+      "error": "500 Server Error: Internal Server Error for url: https://www.businessghana.com/site/jobs/human-resources-officer-jobs/494683/Human-Resource-Officer",
+      "kind": "request_failed"
+    },
+    {
+      "source": "BusinessGhana",
+      "url": "https://www.businessghana.com/site/jobs/sales-representative-jobs/494747/Shop-Attendant",
+      "error": "500 Server Error: Internal Server Error for url: https://www.businessghana.com/site/jobs/sales-representative-jobs/494747/Shop-Attendant",
+      "kind": "request_failed"
+    },
+    {
+      "source": "BusinessGhana",
+      "url": "https://www.businessghana.com/site/jobs/accountant-jobs/494727/Financial-Accountant",
+      "error": "500 Server Error: Internal Server Error for url: https://www.businessghana.com/site/jobs/accountant-jobs/494727/Financial-Accountant",
+      "kind": "request_failed"
+    },
+    {
+      "source": "BusinessGhana",
+      "url": "https://www.businessghana.com/site/jobs/accountant-jobs/494680/Accountant",
+      "error": "500 Server Error: Internal Server Error for url: https://www.businessghana.com/site/jobs/accountant-jobs/494680/Accountant",
+      "kind": "request_failed"
+    },
+    {
+      "source": "BusinessGhana",
+      "url": "https://www.businessghana.com/site/jobs/driver-jobs/459701/Driver",
+      "error": "500 Server Error: Internal Server Error for url: https://www.businessghana.com/site/jobs/driver-jobs/459701/Driver",
+      "kind": "request_failed"
+    },
+    {
+      "source": "BusinessGhana",
+      "url": "https://www.businessghana.com/site/jobs/other-hospitality-jobs/494744/Regulatory-Compliance-Officer",
+      "error": "500 Server Error: Internal Server Error for url: https://www.businessghana.com/site/jobs/other-hospitality-jobs/494744/Regulatory-Compliance-Officer",
+      "kind": "request_failed"
+    },
+    {
+      "source": "BusinessGhana",
+      "url": "https://www.businessghana.com/site/jobs/waiter-jobs /493985/Waiter-East-Legon",
+      "error": "500 Server Error: Internal Server Error for url: https://www.businessghana.com/site/jobs/waiter-jobs%20/493985/Waiter-East-Legon",
+      "kind": "request_failed"
+    },
+    {
+      "source": "BusinessGhana",
+      "url": "https://www.businessghana.com/site/jobs/waiter-jobs%20/493985/Waiter-East-Legon",
+      "error": "500 Server Error: Internal Server Error for url: https://www.businessghana.com/site/jobs/waiter-jobs%20/493985/Waiter-East-Legon",
+      "kind": "request_failed"
+    },
+    {
+      "source": "BusinessGhana",
+      "url": "https://www.businessghana.com/site/jobs/field-sales-representatives-jobs/494329/Sales-Representatives-2",
+      "error": "500 Server Error: Internal Server Error for url: https://www.businessghana.com/site/jobs/field-sales-representatives-jobs/494329/Sales-Representatives-2",
+      "kind": "request_failed"
+    },
+    {
+      "source": "BusinessGhana",
+      "url": "https://www.businessghana.com/site/jobs/field-sales-representatives-jobs/494331/Field-Sales-Representative",
+      "error": "500 Server Error: Internal Server Error for url: https://www.businessghana.com/site/jobs/field-sales-representatives-jobs/494331/Field-Sales-Representative",
+      "kind": "request_failed"
+    },
+    {
+      "source": "BusinessGhana",
+      "url": "https://www.businessghana.com/site/jobs/teacher-jobs/494504/JHS-Science-Teacher-needed-at-Ablekuma-Newtown",
+      "error": "404 Client Error: Not Found for url: https://www.businessghana.com/site/jobs/teacher-jobs/494504/JHS-Science-Teacher-needed-at-Ablekuma-Newtown",
+      "kind": "page_unavailable"
+    },
+    {
+      "source": "BusinessGhana",
+      "url": "https://www.businessghana.com/site/jobs/other-jobs-/494945/Female-Cashier-Teller-needed-Santasi-Kumasi",
+      "error": "HTTPSConnectionPool(host='www.businessghana.com', port=443): Read timed out. (read timeout=40)",
+      "kind": "request_failed"
+    },
+    {
+      "source": "BusinessGhana",
+      "url": "https://www.businessghana.com/site/jobs/other-logistics-jobs/451072/Logistics-Stores-Officer",
+      "error": "HTTPSConnectionPool(host='www.businessghana.com', port=443): Read timed out. (read timeout=40)",
+      "kind": "request_failed"
     }
   ],
   "exclusions": [
     {
       "source": "GLMIS",
-      "url": "https://www.glmis.gov.gh/JobPostings/JobDetails/5465",
+      "url": "https://www.glmis.gov.gh/JobPostings/JobDetails/5551",
+      "reason": "GLMIS advert explicitly indicates overseas work; not imported."
+    },
+    {
+      "source": "GLMIS",
+      "url": "https://www.glmis.gov.gh/JobPostings/JobDetails/5553",
+      "reason": "GLMIS advert explicitly indicates overseas work; not imported."
+    },
+    {
+      "source": "GLMIS",
+      "url": "https://www.glmis.gov.gh/JobPostings/JobDetails/5554",
+      "reason": "GLMIS advert explicitly indicates overseas work; not imported."
+    },
+    {
+      "source": "GLMIS",
+      "url": "https://www.glmis.gov.gh/JobPostings/JobDetails/5566",
       "reason": "GLMIS advert explicitly indicates overseas work; not imported."
     }
   ],
-  "finished_at_utc": "2026-12-30T21:30:39.605450+00:00",
+  "finished_at_utc": "2026-12-31T18:36:37.243622+00:00",
   "pagination": [
     {
       "source": "GhanaCurrentJobs",
@@ -295,8 +467,8 @@
       "source": "BusinessGhana",
       "page": 2,
       "url": "https://www.businessghana.com/site/jobs?page=2",
-      "new_unique_links": 44,
-      "total_unique_links": 123,
+      "new_unique_links": 41,
+      "total_unique_links": 120,
       "result": "Continue",
       "downloaded": true
     },
@@ -304,8 +476,8 @@
       "source": "BusinessGhana",
       "page": 3,
       "url": "https://www.businessghana.com/site/jobs?page=3",
-      "new_unique_links": 36,
-      "total_unique_links": 159,
+      "new_unique_links": 46,
+      "total_unique_links": 166,
       "result": "Continue",
       "downloaded": true
     },
@@ -313,8 +485,8 @@
       "source": "BusinessGhana",
       "page": 4,
       "url": "https://www.businessghana.com/site/jobs?page=4",
-      "new_unique_links": 43,
-      "total_unique_links": 202,
+      "new_unique_links": 46,
+      "total_unique_links": 212,
       "result": "Continue",
       "downloaded": true
     },
@@ -322,8 +494,8 @@
       "source": "BusinessGhana",
       "page": 5,
       "url": "https://www.businessghana.com/site/jobs?page=5",
-      "new_unique_links": 46,
-      "total_unique_links": 248,
+      "new_unique_links": 47,
+      "total_unique_links": 259,
       "result": "Continue",
       "downloaded": true
     },
@@ -331,8 +503,8 @@
       "source": "BusinessGhana",
       "page": 6,
       "url": "https://www.businessghana.com/site/jobs?page=6",
-      "new_unique_links": 49,
-      "total_unique_links": 297,
+      "new_unique_links": 48,
+      "total_unique_links": 307,
       "result": "Continue",
       "downloaded": true
     },
@@ -340,8 +512,8 @@
       "source": "BusinessGhana",
       "page": 7,
       "url": "https://www.businessghana.com/site/jobs?page=7",
-      "new_unique_links": 51,
-      "total_unique_links": 348,
+      "new_unique_links": 46,
+      "total_unique_links": 353,
       "result": "Continue",
       "downloaded": true
     },
@@ -349,8 +521,8 @@
       "source": "BusinessGhana",
       "page": 8,
       "url": "https://www.businessghana.com/site/jobs?page=8",
-      "new_unique_links": 48,
-      "total_unique_links": 396,
+      "new_unique_links": 45,
+      "total_unique_links": 398,
       "result": "Continue",
       "downloaded": true
     },
@@ -358,7 +530,7 @@
       "source": "BusinessGhana",
       "page": 9,
       "url": "https://www.businessghana.com/site/jobs?page=9",
-      "new_unique_links": 49,
+      "new_unique_links": 47,
       "total_unique_links": 445,
       "result": "Continue",
       "downloaded": true
@@ -367,8 +539,8 @@
       "source": "BusinessGhana",
       "page": 10,
       "url": "https://www.businessghana.com/site/jobs?page=10",
-      "new_unique_links": 49,
-      "total_unique_links": 494,
+      "new_unique_links": 48,
+      "total_unique_links": 493,
       "result": "Page limit reached",
       "downloaded": true
     },
@@ -376,8 +548,8 @@
       "source": "GLMIS",
       "page": 1,
       "url": "https://www.glmis.gov.gh/Jobs/",
-      "new_unique_links": 10,
-      "total_unique_links": 10,
+      "new_unique_links": 9,
+      "total_unique_links": 9,
       "result": "Continue",
       "downloaded": true
     },
@@ -385,7 +557,7 @@
       "source": "GLMIS",
       "page": 2,
       "url": "https://www.glmis.gov.gh/jobs?page=2",
-      "new_unique_links": 9,
+      "new_unique_links": 10,
       "total_unique_links": 19,
       "result": "Continue",
       "downloaded": true
@@ -394,9 +566,9 @@
       "source": "GLMIS",
       "page": 3,
       "url": "https://www.glmis.gov.gh/jobs?page=3",
-      "new_unique_links": 8,
-      "total_unique_links": 27,
-      "result": "Page limit reached",
+      "new_unique_links": 3,
+      "total_unique_links": 22,
+      "result": "No next-page link found",
       "downloaded": true
     }
   ]
