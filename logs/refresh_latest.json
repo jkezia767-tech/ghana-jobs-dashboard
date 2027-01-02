@@ -1,5 +1,5 @@
 {
-  "attempted_at_utc": "2027-01-01T17:56:49.002795+00:00",
+  "attempted_at_utc": "2027-01-02T16:46:43.871157+00:00",
   "max_pages": 10,
   "max_details_per_source": 200,
   "source_time_budget_seconds": 2400,
@@ -7,136 +7,123 @@
     {
       "source": "GhanaCurrentJobs",
       "discovered": 199,
-      "updated": 183,
+      "updated": 36,
       "new_records": 0,
       "failed": 0,
       "unavailable": 0,
       "excluded": 0,
-      "deferred": 318,
+      "deferred": 465,
       "queued": 0,
-      "attempted": 183,
+      "attempted": 36,
       "pages_checked": 10,
-      "last_success_utc": "2027-01-01T18:06:49.109931+00:00",
+      "last_success_utc": "2027-01-02T16:49:11.238988+00:00",
       "page_limit": 10,
       "detail_limit": 200,
       "time_budget_seconds": 2400,
       "discovery_stop": "Page limit reached",
       "result": "Success within selected scope",
-      "last_successful_download_utc": "2027-01-01T18:06:49.060415+00:00"
+      "last_successful_download_utc": "2027-01-02T16:49:11.202917+00:00"
     },
     {
       "source": "JobWeb Ghana",
       "discovered": 100,
-      "updated": 77,
+      "updated": 8,
       "new_records": 0,
       "failed": 0,
       "unavailable": 0,
       "excluded": 0,
-      "deferred": 172,
+      "deferred": 241,
       "queued": 0,
-      "attempted": 77,
+      "attempted": 8,
       "pages_checked": 10,
-      "last_success_utc": "2027-01-01T18:11:35.503274+00:00",
+      "last_success_utc": "2027-01-02T16:50:10.442049+00:00",
       "page_limit": 10,
       "detail_limit": 200,
       "time_budget_seconds": 2400,
       "discovery_stop": "Page limit reached",
       "result": "Success within selected scope",
-      "last_successful_download_utc": "2027-01-01T18:11:35.443464+00:00"
+      "last_successful_download_utc": "2027-01-02T16:50:10.398500+00:00"
     },
     {
       "source": "BusinessGhana",
-      "discovered": 495,
-      "updated": 193,
-      "new_records": 0,
+      "discovered": 494,
+      "updated": 200,
+      "new_records": 1,
       "failed": 0,
-      "unavailable": 7,
+      "unavailable": 0,
       "excluded": 0,
-      "deferred": 442,
-      "queued": 385,
+      "deferred": 463,
+      "queued": 365,
       "attempted": 200,
       "pages_checked": 10,
-      "last_success_utc": "2027-01-01T18:48:05.971947+00:00",
+      "last_success_utc": "2027-01-02T17:29:28.652430+00:00",
       "page_limit": 10,
       "detail_limit": 200,
       "time_budget_seconds": 2400,
       "discovery_stop": "Page limit reached",
       "result": "Completed within limits; queue remains",
-      "last_successful_download_utc": "2027-01-01T18:48:05.872935+00:00"
+      "last_successful_download_utc": "2027-01-02T17:29:28.605769+00:00"
     },
     {
       "source": "GLMIS",
       "discovered": 21,
-      "updated": 48,
+      "updated": 0,
       "new_records": 0,
       "failed": 0,
       "unavailable": 0,
-      "excluded": 1,
-      "deferred": 26,
+      "excluded": 7,
+      "deferred": 68,
       "queued": 0,
-      "attempted": 49,
+      "attempted": 7,
       "pages_checked": 3,
-      "last_success_utc": "2027-01-01T18:52:31.174132+00:00",
+      "last_success_utc": "2027-01-02T17:30:20.701000+00:00",
       "page_limit": 3,
       "detail_limit": 50,
       "time_budget_seconds": 900,
       "discovery_stop": "No next-page link found",
-      "result": "Success within selected scope",
+      "result": "Completed with scope exclusions",
       "last_successful_download_utc": "2027-01-01T18:52:31.113849+00:00"
     }
   ],
-  "errors": [
-    {
-      "source": "BusinessGhana",
-      "url": "https://www.businessghana.com/site/jobs/other-healthcare-jobs/494443/HR-Admin-Officer",
-      "error": "404 Client Error: Not Found for url: https://www.businessghana.com/site/jobs/other-healthcare-jobs/494443/HR-Admin-Officer",
-      "kind": "page_unavailable"
-    },
-    {
-      "source": "BusinessGhana",
-      "url": "https://www.businessghana.com/site/jobs/sales-assistant-jobs/493738/Sales-Ladys-Guys",
-      "error": "404 Client Error: Not Found for url: https://www.businessghana.com/site/jobs/sales-assistant-jobs/493738/Sales-Ladys-Guys",
-      "kind": "page_unavailable"
-    },
-    {
-      "source": "BusinessGhana",
-      "url": "https://www.businessghana.com/site/jobs/marketing-executive/495042/Male-Female-Sales-and-Marketing-Executives-Accra",
-      "error": "404 Client Error: Not Found for url: https://www.businessghana.com/site/jobs/marketing-executive/495042/Male-Female-Sales-and-Marketing-Executives-Accra",
-      "kind": "page_unavailable"
-    },
-    {
-      "source": "BusinessGhana",
-      "url": "https://www.businessghana.com/site/jobs/cleaner-jobs/494773/Cleaner",
-      "error": "404 Client Error: Not Found for url: https://www.businessghana.com/site/jobs/cleaner-jobs/494773/Cleaner",
-      "kind": "page_unavailable"
-    },
-    {
-      "source": "BusinessGhana",
-      "url": "https://www.businessghana.com/site/jobs/marketing-manager-jobs/454540/Female-Client-Officer-Sales-and-Marketing-Officer-Kumasi",
-      "error": "404 Client Error: Not Found for url: https://www.businessghana.com/site/jobs/marketing-manager-jobs/454540/Female-Client-Officer-Sales-and-Marketing-Officer-Kumasi",
-      "kind": "page_unavailable"
-    },
-    {
-      "source": "BusinessGhana",
-      "url": "https://www.businessghana.com/site/jobs/accountant-jobs/495059/Payroll-Accountant",
-      "error": "404 Client Error: Not Found for url: https://www.businessghana.com/site/jobs/accountant-jobs/495059/Payroll-Accountant",
-      "kind": "page_unavailable"
-    },
-    {
-      "source": "BusinessGhana",
-      "url": "https://www.businessghana.com/site/jobs/nurse-jobs/495024/General-Nurses-Diploma-NAP-NAC",
-      "error": "404 Client Error: Not Found for url: https://www.businessghana.com/site/jobs/nurse-jobs/495024/General-Nurses-Diploma-NAP-NAC",
-      "kind": "page_unavailable"
-    }
-  ],
+  "errors": [],
   "exclusions": [
     {
       "source": "GLMIS",
-      "url": "https://www.glmis.gov.gh/JobPostings/JobDetails/5545",
+      "url": "https://www.glmis.gov.gh/JobPostings/JobDetails/5480",
+      "reason": "GLMIS advert explicitly indicates overseas work; not imported."
+    },
+    {
+      "source": "GLMIS",
+      "url": "https://www.glmis.gov.gh/JobPostings/JobDetails/5524",
+      "reason": "GLMIS advert explicitly indicates overseas work; not imported."
+    },
+    {
+      "source": "GLMIS",
+      "url": "https://www.glmis.gov.gh/JobPostings/JobDetails/5525",
+      "reason": "GLMIS advert explicitly indicates overseas work; not imported."
+    },
+    {
+      "source": "GLMIS",
+      "url": "https://www.glmis.gov.gh/JobPostings/JobDetails/5531",
+      "reason": "GLMIS advert explicitly indicates overseas work; not imported."
+    },
+    {
+      "source": "GLMIS",
+      "url": "https://www.glmis.gov.gh/JobPostings/JobDetails/5534",
+      "reason": "GLMIS advert explicitly indicates overseas work; not imported."
+    },
+    {
+      "source": "GLMIS",
+      "url": "https://www.glmis.gov.gh/JobPostings/JobDetails/5535",
+      "reason": "GLMIS advert explicitly indicates overseas work; not imported."
+    },
+    {
+      "source": "GLMIS",
+      "url": "https://www.glmis.gov.gh/JobPostings/JobDetails/5536",
       "reason": "GLMIS advert explicitly indicates overseas work; not imported."
     }
   ],
-  "finished_at_utc": "2027-01-01T18:52:31.175486+00:00",
+  "finished_at_utc": "2027-01-02T17:30:20.702073+00:00",
   "pagination": [
     {
       "source": "GhanaCurrentJobs",
@@ -322,8 +309,8 @@
       "source": "BusinessGhana",
       "page": 1,
       "url": "https://www.businessghana.com/site/jobs",
-      "new_unique_links": 72,
-      "total_unique_links": 72,
+      "new_unique_links": 65,
+      "total_unique_links": 65,
       "result": "Continue",
       "downloaded": true
     },
@@ -331,8 +318,8 @@
       "source": "BusinessGhana",
       "page": 2,
       "url": "https://www.businessghana.com/site/jobs?page=2",
-      "new_unique_links": 44,
-      "total_unique_links": 116,
+      "new_unique_links": 45,
+      "total_unique_links": 110,
       "result": "Continue",
       "downloaded": true
     },
@@ -341,7 +328,7 @@
       "page": 3,
       "url": "https://www.businessghana.com/site/jobs?page=3",
       "new_unique_links": 46,
-      "total_unique_links": 162,
+      "total_unique_links": 156,
       "result": "Continue",
       "downloaded": true
     },
@@ -349,8 +336,8 @@
       "source": "BusinessGhana",
       "page": 4,
       "url": "https://www.businessghana.com/site/jobs?page=4",
-      "new_unique_links": 44,
-      "total_unique_links": 206,
+      "new_unique_links": 46,
+      "total_unique_links": 202,
       "result": "Continue",
       "downloaded": true
     },
@@ -358,8 +345,8 @@
       "source": "BusinessGhana",
       "page": 5,
       "url": "https://www.businessghana.com/site/jobs?page=5",
-      "new_unique_links": 46,
-      "total_unique_links": 252,
+      "new_unique_links": 48,
+      "total_unique_links": 250,
       "result": "Continue",
       "downloaded": true
     },
@@ -367,8 +354,8 @@
       "source": "BusinessGhana",
       "page": 6,
       "url": "https://www.businessghana.com/site/jobs?page=6",
-      "new_unique_links": 49,
-      "total_unique_links": 301,
+      "new_unique_links": 50,
+      "total_unique_links": 300,
       "result": "Continue",
       "downloaded": true
     },
@@ -376,8 +363,8 @@
       "source": "BusinessGhana",
       "page": 7,
       "url": "https://www.businessghana.com/site/jobs?page=7",
-      "new_unique_links": 47,
-      "total_unique_links": 348,
+      "new_unique_links": 49,
+      "total_unique_links": 349,
       "result": "Continue",
       "downloaded": true
     },
@@ -385,7 +372,7 @@
       "source": "BusinessGhana",
       "page": 8,
       "url": "https://www.businessghana.com/site/jobs?page=8",
-      "new_unique_links": 49,
+      "new_unique_links": 48,
       "total_unique_links": 397,
       "result": "Continue",
       "downloaded": true
@@ -394,8 +381,8 @@
       "source": "BusinessGhana",
       "page": 9,
       "url": "https://www.businessghana.com/site/jobs?page=9",
-      "new_unique_links": 49,
-      "total_unique_links": 446,
+      "new_unique_links": 47,
+      "total_unique_links": 444,
       "result": "Continue",
       "downloaded": true
     },
@@ -403,8 +390,8 @@
       "source": "BusinessGhana",
       "page": 10,
       "url": "https://www.businessghana.com/site/jobs?page=10",
-      "new_unique_links": 49,
-      "total_unique_links": 495,
+      "new_unique_links": 50,
+      "total_unique_links": 494,
       "result": "Page limit reached",
       "downloaded": true
     },
